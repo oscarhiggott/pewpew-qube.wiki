@@ -3,3 +3,5 @@
 [PewPew PyGame repo](https://github.com/pewpew-game/pew-pygame.git)
 
 [Quirk](https://algassert.com/quirk)
+
+[Aether](https://github.com/quantumjim/aether)
