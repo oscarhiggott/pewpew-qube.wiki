@@ -1,3 +1,5 @@
 [James' PewPew Documentation](https://github.com/quantumjim/pewpew_qiskit_workshops)
 
 [PewPew PyGame repo](https://github.com/pewpew-game/pew-pygame.git)
+
+[Quirk](https://algassert.com/quirk)
