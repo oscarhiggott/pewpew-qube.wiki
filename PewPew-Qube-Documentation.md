@@ -7,7 +7,3 @@
 [Quirk](https://algassert.com/quirk)
 
 [Aether](https://github.com/quantumjim/aether)
-
-[Elementary quantum gates](https://arxiv.org/pdf/quant-ph/9503016.pdf)
-
-[Quantum chemistry circuits](https://arxiv.org/pdf/1001.3855.pdf)
