@@ -8,4 +8,4 @@ It will contain a collection of links to other existing PewPew games
 
 The new document will be hosted in this github repository and be linked from James' repository.
 
-[trinket.io](https://trinket.io/features/pygame)
+Mentioned during the web conference: [trinket.io](https://trinket.io/features/pygame)
