@@ -5,3 +5,5 @@ Aim to expand the existing documentation:
 
 This documentation will be part of a central document targeted for future PewPew workshops. 
 It will contain a collection of links to other existing PewPew games
+
+The new document will be hosted in this github repository and be linked from James' repository.
