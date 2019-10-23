@@ -7,3 +7,5 @@ This documentation will be part of a central document targeted for future PewPew
 It will contain a collection of links to other existing PewPew games
 
 The new document will be hosted in this github repository and be linked from James' repository.
+
+[trinket.io](https://trinket.io/features/pygame)
